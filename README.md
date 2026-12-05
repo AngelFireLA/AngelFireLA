@@ -1,6 +1,6 @@
 <div align="center">
 
-### AngelFire
+## AngelFire
 
 `Python` · `Computer Vision` · `Reinforcement Learning` · `Simulators`
 
