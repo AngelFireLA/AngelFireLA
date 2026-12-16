@@ -17,11 +17,13 @@ Most of my projects are game-related, alongside search algorithms, web tools, an
 
 | Project | Focus | Details |
 | :--- | :--- | :--- |
-| **[PylaAI](https://github.com/PylaAI/PylaAI)** | Computer Vision, Bots | Real-time Brawl Stars bot (YOLO, ONNX Runtime, Flask UI, Discord control). Owner and main dev since Aug 2024; 13k+ Discord members, ~2k tickets handled. Current models are listed in **[BrawlStarsBotMaking](https://github.com/AngelFireLA/BrawlStarsBotMaking)**. |
-| **PylaPerfectRenderer** *(private)* | Computer Vision, 3D | Renderer built from Brawl Stars' 3D models, textures, and maps producing up to 100k auto-labeled frames that transfer directly to the live game. |
-| **BrawlStarsRL** *(private)* | RL, Simulation | Battle simulator rebuilt from the game's code (Ghidra) and calibrated on PylaAI's perception; PPO agent beats PylaAI's standard playstyle in 1v1. |
+| **[PylaAI](https://github.com/PylaAI/PylaAI)** | Computer Vision, Bots | Real-time Brawl Stars bot (YOLO, ONNX Runtime, Flask UI, Discord control). Owner and main dev since Aug 2024; 14k+ Discord members, ~2k tickets handled. Current models are listed in **[BrawlStarsBotMaking](https://github.com/AngelFireLA/BrawlStarsBotMaking)**. |
+| **PylaWallDetector** *(private)* | Computer Vision, 3D | Renderer built from Brawl Stars' 3D models, textures, and maps producing up to 100k auto-labeled 720p frames that transfer directly to the live game. |
+| **BrawlStarsRERL** *(private)* | RL, Simulation | Battle simulator rebuilt from the game's code (Ghidra) and calibrated on PylaAI's perception; PPO agent beats PylaAI's standard playstyle in 1v1. |
 | **[MinecraftRL](https://github.com/AngelFireLA/MinecraftRL)** | Reinforcement Learning | Multi-client (up to 10x) Minecraft 1.8.9 environments where PPO agents learn aiming, tool switching, bridging, and breaking bed defenses. |
-| **[BetterNavigation](https://github.com/AngelFireLA/BetterNavigation)** *(semi-private)* | RL, Physics Sim | Minecraft mod with a tick-exact movement simulator, A* pathfinding, and currently private, a recurrent PPO PvP agent trained on 183 maps (~85% win rate vs. me). |
+| **[BetterNavigation](https://github.com/AngelFireLA/BetterNavigation)** | Pathfinding, Physics Sim | Minecraft mod with a tick-exact movement simulator and A* pathfinding for parkour and bridging using only player inputs. |
+| **BetterCombatRL** *(private)* | RL, Physics Sim | Minecraft PvP mod built on BetterNavigation. Recurrent PPO trained in simulation on 183 recorded maps. Three early versions won a combined 102/119 rounds vs. me in game. |
+| **[EasyUML](https://github.com/AngelFireLA/EasyUML)** · **[Try it](https://easy-uml.angelfirela.dev/)** | Web, UML | Class diagram editor I made for my coursework. Live collaboration by link, automatic links from attribute types, getter/setter generation, and PlantUML import/export. |
 | **[ParkourSolverMod](https://github.com/AngelFireLA/ParkourSolverMod)** | Search | Minecraft parkour mod fork with a Rust beam-search planner that finds and replays exact tick-by-tick inputs, reaching or beating the best human times on some maps. |
 | **Financial Forecasting** *(private)* | ML, Time Series | Solo ML internship pipeline: data prep, features, TensorFlow/Keras Tuner LSTMs, probabilistic regression, backtests, paper trading. |
 | **[NewsAnalyzer](https://github.com/AngelFireLA/NewsAnalyzer)** | Web, LLM | Fact-checker using Gemini and Google Search for a trust score and sources (Flask backend; React frontend by Dreeeems). |
